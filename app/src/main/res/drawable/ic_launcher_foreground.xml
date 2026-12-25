@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- All foreground geometry (including halos/strokes) strictly inside the 66dp circular safe zone (r <= 33 from 54,54) -->
+
+    <!-- Soft amber gravity well halo -->
+    <path
+        android:fillColor="#29FBBF24"
+        android:pathData="M45,44 A14,14 0 1,1 44.99,44 Z" />
+    <path
+        android:strokeColor="#55FBBF24"
+        android:strokeWidth="1.2"
+        android:fillColor="#00000000"
+        android:pathData="M45,46.8 A11.2,11.2 0 1,1 44.99,46.8 Z" />
+
+    <!-- Curved cyan slingshot trajectory bending around the amber well -->
+    <path
+        android:pathData="M32,68 C27,50 40,34 62,37"
+        android:strokeColor="#4022D3EE"
+        android:strokeWidth="5.6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M32,68 C27,50 40,34 62,37"
+        android:strokeColor="#FF22D3EE"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Launch origin node -->
+    <path
+        android:fillColor="#FF22D3EE"
+        android:pathData="M32,65.2 A2.8,2.8 0 1,1 31.99,65.2 Z" />
+    <path
+        android:fillColor="#FFF8FAFC"
+        android:pathData="M32,66.7 A1.3,1.3 0 1,1 31.99,66.7 Z" />
+
+    <!-- Amber gravity well core -->
+    <path
+        android:fillColor="#FF0A1122"
+        android:strokeColor="#FFFBBF24"
+        android:strokeWidth="2.8"
+        android:pathData="M45,49.5 A8.5,8.5 0 1,1 44.99,49.5 Z" />
+    <path
+        android:fillColor="#FFF59E0B"
+        android:pathData="M45,54.4 A3.6,3.6 0 1,1 44.99,54.4 Z" />
+
+    <!-- Target reticle (center 69,39; max radial extent <= 30.5 from 54,54) -->
+    <path
+        android:fillColor="#2634D399"
+        android:strokeColor="#FF34D399"
+        android:strokeWidth="2.3"
+        android:pathData="M69,32 A7,7 0 1,1 68.99,32 Z" />
+    <path
+        android:strokeColor="#FFFBBF24"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M69,29.4 L69,32.8 M69,45.2 L69,48.6 M59.4,39 L62.8,39 M75.2,39 L78.6,39" />
+    <path
+        android:fillColor="#FFF8FAFC"
+        android:pathData="M69,37 A2,2 0 1,1 68.99,37 Z" />
+
+    <!-- Secondary subtle orbital counter-arc -->
+    <path
+        android:pathData="M40,70 C50,74 64,71 71,60"
+        android:strokeColor="#6622D3EE"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:fillColor="#CCFBBF24"
+        android:pathData="M71,58.2 A1.8,1.8 0 1,1 70.99,58.2 Z" />
+</vector>

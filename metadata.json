@@ -1,0 +1,6 @@
+{
+  "name": "GRAV-0",
+  "description": "GRAV-0: Francotirador Orbital — Arcade minimalista de precisión y físicas gravitacionales 2D, 100% offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
